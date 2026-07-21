@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VETO 雙組合評估：Shopify＋ECOUNT vs EasyStore＋ECOUNT｜2026-07-21</title>
+<style>
+:root{
+  --bg:#F2ECDF; --surface:#FCFAF4; --surface-2:#F7F1E6;
+  --ink:#22271F; --muted:#62665A; --line:#E4DCCB;
+  --primary:#34573B; --primary-strong:#274430;
+  --primary-soft:rgba(52,87,59,.10); --primary-line:rgba(52,87,59,.30);
+  --clay:#8F6234; --warn:#96611B; --danger:#AF4636;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#15170F; --surface:#1E2016; --surface-2:#24271B;
+    --ink:#ECE9DE; --muted:#9D9B88; --line:#2F3123;
+    --primary:#9BC084; --primary-strong:#B4D49E;
+    --primary-soft:rgba(155,192,132,.14); --primary-line:rgba(155,192,132,.38);
+    --clay:#CB9C6E; --warn:#E0AC5B; --danger:#E0806F;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15170F; --surface:#1E2016; --surface-2:#24271B;
+  --ink:#ECE9DE; --muted:#9D9B88; --line:#2F3123;
+  --primary:#9BC084; --primary-strong:#B4D49E;
+  --primary-soft:rgba(155,192,132,.14); --primary-line:rgba(155,192,132,.38);
+  --clay:#CB9C6E; --warn:#E0AC5B; --danger:#E0806F;
+}
+:root[data-theme="light"]{
+  --bg:#F2ECDF; --surface:#FCFAF4; --surface-2:#F7F1E6;
+  --ink:#22271F; --muted:#62665A; --line:#E4DCCB;
+  --primary:#34573B; --primary-strong:#274430;
+  --primary-soft:rgba(52,87,59,.10); --primary-line:rgba(52,87,59,.30);
+  --clay:#8F6234; --warn:#96611B; --danger:#AF4636;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"Segoe UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;
+  font-size:16px; line-height:1.75;
+}
+.wrap{max-width:860px;margin:0 auto;padding:44px 22px;}
+h1{font-size:1.55rem;font-weight:600;line-height:1.4;}
+h2{font-size:1.15rem;font-weight:600;margin:2.4em 0 .8em;color:var(--primary);border-left:4px solid var(--primary);padding-left:.6em;}
+h3{font-size:1rem;font-weight:600;margin:1.6em 0 .5em;}
+p{margin:.7em 0;}
+.sub{color:var(--muted);font-size:.88rem;margin-top:.4em;}
+.pill{display:inline-block;border-radius:999px;padding:.1em .8em;font-size:.76rem;letter-spacing:.05em;background:var(--primary-soft);color:var(--primary);border:1px solid var(--primary-line);margin-right:.4em;}
+.pill.warn{background:transparent;color:var(--warn);border-color:var(--warn);}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:1em 0;}
+.card h3:first-child{margin-top:0;}
+.verdict{border-left:4px solid var(--primary);}
+.verdict .big{font-size:1.15rem;font-weight:600;}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:1em 0;background:var(--surface);}
+table{border-collapse:collapse;width:100%;min-width:620px;}
+th{background:var(--surface-2);color:var(--muted);font-size:.76rem;letter-spacing:.05em;text-align:left;padding:10px 12px;white-space:nowrap;}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;font-size:.94rem;}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.ok{color:var(--primary);font-weight:600;white-space:nowrap;}
+.part{color:var(--warn);font-weight:600;white-space:nowrap;}
+.no{color:var(--danger);font-weight:600;white-space:nowrap;}
+ol,ul{padding-left:1.4em;margin:.7em 0;}
+li{margin:.35em 0;}
+a{color:var(--primary);word-break:break-all;}
+.foot{color:var(--muted);font-size:.88rem;border-top:1px solid var(--line);margin-top:3em;padding-top:1.2em;}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:1em 0;}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;}
+.kpi .n{font-size:1.3rem;font-weight:600;font-variant-numeric:tabular-nums;}
+.kpi .l{color:var(--muted);font-size:.82rem;}
+.note{font-size:.88rem;color:var(--muted);}
+strong{font-weight:600;}
+.src{font-size:.82rem;color:var(--muted);}
+code{font-family:Consolas,Menlo,monospace;font-size:.85em;background:var(--primary-soft);padding:1px 5px;border-radius:4px;word-break:break-all;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>VETO 雙組合評估：Shopify＋ECOUNT vs EasyStore＋ECOUNT</h1>
+<p class="sub">含 Open API／MCP「Claude Code 完整操控」可行性與建置維護費｜六路官方一手查證＋關鍵主張反證（10 條全數 CONFIRMED）｜2026-07-21｜如菓工程統籌</p>
+
+<div class="card verdict">
+  <p class="big">結論：<span style="color:var(--primary)">兩個組合都成立</span>，而且 ECOUNT 是今天評估過的所有進銷存選項中<strong>性價比最高的一塊拼圖</strong>——台幣 1,500/月（年繳 16,500）全模組不限人數，官方就有應收帳齡、沖帳、客戶信用額度、條碼、進貨、多倉，價格是 CMT 智能款的 <strong>23%</strong>。</p>
+  <p>兩組合的差異不在 ERP 而在前台：<strong>Shopify＋ECOUNT 第一年約 9.7 萬</strong>、AI 操控最強（Shopify 官方出了 Claude Code 專用工具包）；<strong>EasyStore＋ECOUNT 約 11.8 萬</strong>、台幣在地零匯率風險。共同前提：ECOUNT 與兩個平台都<strong>沒有現成接口</strong>，訂單拋轉靠賈維斯用雙邊 API 自建中間層（官方免費 API、可行性已驗證）。三個 ECOUNT 待確認項不影響方向、影響全自動化程度（§7）。</p>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="n">NT$ 16,500</div><div class="l">ECOUNT 年繳（全模組·不限人數）</div></div>
+  <div class="kpi"><div class="n">≈ 9.7 / 11.8 萬</div><div class="l">兩組合第一年（Shopify／EasyStore）</div></div>
+  <div class="kpi"><div class="n">10 / 10</div><div class="l">關鍵主張反證全數 CONFIRMED</div></div>
+  <div class="kpi"><div class="n">官方外掛</div><div class="l">Shopify AI Toolkit 支援 Claude Code</div></div>
+</div>
+
+<h2>1. ECOUNT 是什麼、接得住什麼</h2>
+<p>ECOUNT（億看）＝韓商雲端 ERP，台灣板橋有辦公室（02-8660-3660）、繁中介面。官方定價<strong>全模組單一價 NT$1,500/月、使用人數與容量無上限</strong>；FAQ 明文免安裝、無維護費、無解約金、含兩次免費教育訓練，官網未列任何導入費。</p>
+<div class="tablebox"><table>
+<tr><th>VETO 需要的職能</th><th>ECOUNT 官方明文</th><th>對照（CMT 智能款 72,000/年）</th></tr>
+<tr><td>應收帳齡</td><td><span class="ok">✔</span> 「應收/應付回收期間表」＋「餘額分析表」內建報表（反證確認）</td><td>CMT 有；<strong>兩平台原生皆無</strong>——ECOUNT 用 23% 的價格補上</td></tr>
+<tr><td>月結沖帳</td><td><span class="ok">✔</span> 電子發票頁明文「會計立沖帳」；銷貨單送出應收自動記帳</td><td>CMT 有</td></tr>
+<tr><td>客戶信用額度</td><td><span class="ok">✔</span> 每客戶可設額度、超額通知並<strong>限制存單</strong>——月結 SOP「審單放行」直接系統化</td><td>CMT 未明列此項——ECOUNT 反超</td></tr>
+<tr><td>條碼進出貨/盤點</td><td><span class="ok">✔</span> 掃碼輸入銷貨/進貨、標籤自訂列印、手機相機＋市售 USB 掃描槍即相容（免專屬硬體）</td><td>CMT 有（綁定藍芽槍）</td></tr>
+<tr><td>進貨/多倉/WMS</td><td><span class="ok">✔</span> 採購計畫/MRP/進貨入庫/多倉/WMS 全模組內含</td><td>CMT 有</td></tr>
+<tr><td>台灣電子發票</td><td><span class="part">◐</span> 官方有電子發票功能頁（銷貨單直開、月底彙總開立、作廢/折讓/註銷）——但<strong>與財政部/加值中心的串接路徑未明文</strong>，導入前電話確認</td><td>CMT 電子發票是另收費模組</td></tr>
+<tr><td>電商直連</td><td><span class="no">✘</span> 官方約 30 個原生整合平台（蝦皮/Lazada/TikTok Shop/Cafe24…）<strong>不含 Shopify、EasyStore、momo</strong></td><td>CMT 直連 EasyStore（但不連 Shopify）</td></tr>
+</table></div>
+<p class="src">來源：ecount.com/tw（定價/FAQ/應收應付/應收帳款管理/條碼/電子發票各官方頁）、ecount.com/us（Open API/開放商城管理/教育訓練）——查證日 2026-07-21，關鍵主張經獨立反證員確認</p>
+
+<h2>2. 串接架構：沒有現成接口，中間層由賈維斯自建</h2>
+<div class="card">
+<p><strong>ECOUNT Open API：官方免費（明文「不另收費」）</strong>，公開端點清單含——銷售訂單建立、<strong>銷貨單建立（送出即自動產生應收）</strong>、線上商店訂單匯入、客戶/廠商建立、品項 CRUD、採購單、<strong>庫存餘額查詢（含分倉）</strong>。認證＝ERP 內核發 API 金鑰（效期一年可延長）＋登入取 SESSION。</p>
+<p><strong>資料流（兩組合同架構）</strong>：平台訂單（webhook／API 輪詢）→ 賈維斯中間層 → ECOUNT 開銷貨單 → 應收自動記帳＋帳齡報表＋信用額度把關 → 月末 ECOUNT 彙總對帳＋開發票 → 收款後沖帳。<strong>無碼備援</strong>：ECOUNT 官方支援 Excel 批次上傳銷售/會計傳票（API 斷線時人工救援路徑）。</p>
+<p class="note">誠實揭露兩點：①公開端點清單<strong>查無「收款/沖帳」寫入端點</strong>——「收款也全自動」能不能做到，要開通帳號後看登入版完整文件才知道；做不到的話沖帳改在 ECOUNT 後台人工按（仍有帳齡報表撐腰，比純平台人工強一級）。②API 呼叫次數限制官方未公開，同樣開帳號後確認。</p>
+</div>
+
+<h2>3. 老闆問的：Open API／MCP，Claude Code 操控得了嗎？</h2>
+<div class="tablebox"><table>
+<tr><th>系統</th><th>官方 MCP／AI 工具</th><th>API 完整度</th><th>Claude Code 操控結論</th></tr>
+<tr><td><strong>Shopify</strong></td><td><span class="ok">✔ 官方第一方</span>：<strong>Shopify AI Toolkit 正式支援 Claude Code</strong>（<code>claude plugin install shopify-ai-toolkit@claude-plugins-official</code>）——含文件/schema 查詢、GraphQL 驗證、<strong><code>shopify store execute</code> 直接管店</strong>（查詢＋加 <code>--allow-mutations</code> 寫入商品/庫存/訂單）；另有 Dev MCP（本機免認證查文件）與 Storefront MCP（顧客購物代理）。無獨立 Admin MCP，但 CLI 已封裝管店能力</td><td>Admin GraphQL 全資源含 B2B/價格表；官方 Node SDK；token 24h 自動刷新</td><td><span class="ok">✔ 今天就能</span>，且是三系統中唯一有官方 AI 捷徑的</td></tr>
+<tr><td><strong>EasyStore</strong></td><td><span class="no">✘ 無官方 MCP／AI 工具／SDK</span>（唯一原生 AI＝商品文案 ChatGPT 按鈕）</td><td>Open API 26 資源 CRUD＋webhook（已驗證）；<strong>token 永久有效免刷新</strong>（自建利多）；批發價與報表無 API</td><td><span class="ok">✔ 可行</span>，但 MCP 全自建、工程與維護在我方</td></tr>
+<tr><td><strong>ECOUNT</strong></td><td><span class="no">✘ 無 MCP／AI 工具</span></td><td>Open API 免費；銷貨/採購/庫存/客戶端點公開；收款端點與限流待登入確認</td><td><span class="ok">✔ 可行</span>（自建 MCP 包 OpenAPI），沖帳全自動與否待文件</td></tr>
+</table></div>
+<p><strong>白話結論</strong>：老闆問「有沒有 Open API／MCP 讓 Claude Code 完整操控運營」——<strong>兩組合都做得到</strong>。差別是 Shopify 那邊官方已經把路鋪好（第一方 Claude Code 外掛，本次查證的意外亮點）；EasyStore 和 ECOUNT 的路要我自己鋪（材料齊全、已各自驗證）。</p>
+<p class="src">來源：github.com/Shopify/Shopify-AI-Toolkit、shopify.dev/docs/apps/build/ai-toolkit、…/devmcp、…/storefront-mcp、…/shopify-cli/store/store-execute（反證確認）；developers.easystore.co/docs/api/authentication（token permanent）；ecount.com/us/ecount/product/erp_open-api</p>
+
+<h2>4. 兩組合費用明細</h2>
+<p class="note">口徑：不含綠界收單費 2.75%（各案皆有）；Shopify 含其平台性 1% 加抽；匯率假設 31.5。B2C 即時電子發票暫按平台端 App 開立（Shopify＝Ako／EasyStore＝綠界 App），B2B 月結彙總發票由 ECOUNT 開；若電話確認 ECOUNT 可合規承接 B2C 開票，平台端發票費用可再省。</p>
+<div class="tablebox"><table>
+<tr><th>項目</th><th class="num">組合 A：Shopify Grow＋ECOUNT</th><th class="num">組合 B：EasyStore 成長版＋ECOUNT</th></tr>
+<tr><td>平台年費</td><td class="num">18,522</td><td class="num">64,788</td></tr>
+<tr><td>第三方金流加抽 1%（B2C 180 萬）</td><td class="num">18,000</td><td class="num">0</td></tr>
+<tr><td>ECOUNT 年繳</td><td class="num">16,500</td><td class="num">16,500</td></tr>
+<tr><td>B2C 發票＋超商物流</td><td class="num">10,962（Ako App）</td><td class="num">3,600（綠界 App 設定，一次性）</td></tr>
+<tr><td>條碼掃描槍（市售 USB）</td><td class="num">1,500</td><td class="num">1,500</td></tr>
+<tr><td>建置／上架（行情估）</td><td class="num">30,000</td><td class="num">30,000</td></tr>
+<tr><td>網域</td><td class="num">1,500</td><td class="num">1,500</td></tr>
+<tr><td>中間層／MCP 開發維運</td><td class="num">0（賈維斯承接）</td><td class="num">0（賈維斯承接）</td></tr>
+<tr><td><strong>第一年合計</strong></td><td class="num"><strong>≈ 96,984</strong></td><td class="num"><strong>≈ 117,888</strong></td></tr>
+<tr><td><strong>三年 TCO</strong></td><td class="num"><strong>≈ 231,000</strong></td><td class="num"><strong>≈ 285,000</strong></td></tr>
+</table></div>
+
+<h3>與今天已評的其他方案總對照（第一年／三年，同口徑）</h3>
+<div class="tablebox"><table>
+<tr><th>方案</th><th class="num">第一年</th><th class="num">三年</th><th>月結應收怎麼解</th></tr>
+<tr><td>Shopify Grow 單機</td><td class="num">7.9 萬</td><td class="num">17.7 萬</td><td>平台原生 Net terms（無帳齡報表）</td></tr>
+<tr><td><strong>Shopify Grow＋ECOUNT</strong></td><td class="num"><strong>9.7 萬</strong></td><td class="num"><strong>23.1 萬</strong></td><td><span class="ok">雙保險</span>：平台原生 Net terms＋ERP 帳齡/沖帳/信用額度</td></tr>
+<tr><td>EasyStore 單機</td><td class="num">10.3 萬</td><td class="num">23.5 萬</td><td>賈維斯 API 自建台帳（自建系統）</td></tr>
+<tr><td><strong>EasyStore＋ECOUNT</strong></td><td class="num"><strong>11.8 萬</strong></td><td class="num"><strong>28.5 萬</strong></td><td><span class="ok">現成 ERP</span>：帳齡/沖帳/信用額度</td></tr>
+<tr><td>EasyStore＋CMT 智能款（原建議書）</td><td class="num">17.5 萬</td><td class="num">44.6 萬</td><td>現成 ERP＋出貨掃碼核對＋EasyStore 直連</td></tr>
+</table></div>
+<p><strong>解讀</strong>：加 ECOUNT 每年多 16,500，買到「現成應收管理＋會計整帳＋信用額度自動把關」——把先前兩個單機方案最大的軟肋（月結靠人工或靠自建）用<strong>四分之一的 CMT 價格</strong>補成現成軟體。CMT 剩餘的獨門價值只剩「EasyStore 官方直連（免自建中間層）＋出貨掃碼核對」兩項，是否值每年多 5.5 萬，老闆判斷。</p>
+
+<h2>5. 兩組合正面對決</h2>
+<div class="tablebox"><table>
+<tr><th>維度</th><th>A：Shopify＋ECOUNT</th><th>B：EasyStore＋ECOUNT</th><th>優勢方</th></tr>
+<tr><td>B2B 月結</td><td>平台原生 Net 7–90＋催款＋ECOUNT 帳齡沖帳＝<span class="ok">雙保險</span></td><td>手動付款＋ECOUNT 帳齡沖帳</td><td>A</td></tr>
+<tr><td>AI 操控</td><td><span class="ok">官方 Claude Code 外掛</span>＋自建 ECOUNT MCP</td><td>雙邊全自建（EasyStore token 永久是小利多）</td><td>A</td></tr>
+<tr><td>計價/抽成</td><td>USD＋1% 加抽</td><td><span class="ok">台幣＋0 加抽</span></td><td>B</td></tr>
+<tr><td>蝦皮擴充</td><td>平台不原生；<span class="ok">ECOUNT 原生蝦皮</span>可補</td><td><span class="ok">平台與 ECOUNT 都原生蝦皮</span>（雙保險）</td><td>B</td></tr>
+<tr><td>盤點</td><td>ECOUNT 條碼盤點（平台原生無）</td><td>EasyStore POS 盤點＋ECOUNT 盤點<span class="ok">雙工具</span></td><td>B</td></tr>
+<tr><td>中間層工程量</td><td>平台端官方工具省一半，ECOUNT 端自建</td><td>兩端都自建</td><td>A</td></tr>
+<tr><td>費用（三年）</td><td class="num"><span class="ok">≈ 23.1 萬</span></td><td class="num">≈ 28.5 萬</td><td>A</td></tr>
+<tr><td>匯率/在地風險</td><td>平台費隨 USD 波動</td><td><span class="ok">全台幣</span>（ECOUNT 也是台幣計價）</td><td>B</td></tr>
+</table></div>
+<p><strong>賈維斯判讀</strong>：A 組合贏在「月結雙保險＋官方 AI 工具＋帳面便宜 5 萬」，B 組合贏在「全台幣＋蝦皮雙原生＋盤點雙工具」。與昨天前的局面最大的不同：<strong>ECOUNT 讓兩條路線的應收缺口同時消失</strong>，平台選擇回歸「USD 容忍度 vs 官方 AI 捷徑」的取捨——決策權重比單機對決時更往老闆的營運偏好傾斜。</p>
+
+<h2>6. 給老闆的行動建議</h2>
+<ol>
+<li><strong>先開 ECOUNT 免費試用</strong>（不用先選平台！）：①登入拿完整 API 文件，驗證「收款沖帳」有無 API 端點＋呼叫限制 ②電話問台灣電子發票串接路徑（02-8660-3660）③實際點一輪應收報表與信用額度。這三項答案直接決定全自動化程度。</li>
+<li><strong>平台端維持雙軌實測</strong>（原計畫不變）：Shopify 開發店（順便裝官方 AI Toolkit 實測 store execute）＋EasyStore 試用店，同劇本跑。</li>
+<li><strong>三步併一步</strong>：ECOUNT 試用＋兩平台實測可同週進行，跑完三個系統的實測數據就能終局拍板——不用再做紙上評估了。</li>
+<li>提醒不變：9 萬建置合約（EasyStore 標的）簽署前先等平台拍板。</li>
+</ol>
+
+<h2>7. 風險與待確認</h2>
+<ul>
+<li><span class="pill warn">待確認</span><strong>ECOUNT 收款沖帳 API</strong>：公開端點清單查無，登入後文件定生死——沒有的話「收款」一步改後台人工（其餘自動化不受影響）。</li>
+<li><span class="pill warn">待確認</span><strong>ECOUNT 台灣電子發票合規路徑</strong>：官方功能頁有開立/作廢/折讓，但與財政部/加值中心串接細節未明文；若不能合規承接，B2C 發票維持平台端 App（費用已列）、B2B 彙總發票再確認。</li>
+<li><span class="pill warn">待確認</span>ECOUNT API 呼叫限制（未公開）；Shopify <code>store execute</code> 對正式店寫入建議先在測試店驗一輪。</li>
+<li><strong>結構性風險</strong>：中間層（訂單拋轉）是自建元件，斷線時 ECOUNT 官方 Excel 批次上傳為人工備援；台帳與 ERP 以日結核對。</li>
+<li><strong>放棄 CMT 的殘留代價</strong>：出貨掃碼核對（scan-to-verify）三個系統都沒有原生——維持人工核對或日後補 App。</li>
+</ul>
+
+<h2>8. 查證方法與誠信聲明</h2>
+<ul>
+<li>六路並行研究（ECOUNT 功能價格／ECOUNT API／ECOUNT 電商串接／Shopify MCP·AI／EasyStore MCP·AI／組合成本），共 17 個查證員、225+ 次工具呼叫；ECOUNT 以 ecount.com（tw/us）官方頁為準，Shopify 以 shopify.dev 與官方 GitHub 為準。</li>
+<li><strong>10 條關鍵主張逐條反證全數 CONFIRMED</strong>（含 ECOUNT 台灣定價、AR 帳齡報表、電子發票功能、API 免費、Shopify AI Toolkit 支援 Claude Code、store execute 寫入機制、市售掃描槍相容）。</li>
+<li>EasyStore MCP 一路初跑回傳無效資料，<strong>已重派補查</strong>（其 API 事實沿用今日稍早已反證的查證）；此類品管事件如實揭露。</li>
+<li>查不到官方明文的（ECOUNT 收款端點/限流/發票串接細節、建站行情屬非官方多源）一律標註，不寫死。</li>
+</ul>
+
+<div class="foot">
+<p>資料來源：全部官方一手 URL 標註於各節末（查證日 2026-07-21）；建站行情為非官方多源區間估。費用以官方牌價與 NT$31.5/USD 假設試算；「待確認」項目如實標註，NEVER 編造。</p>
+<p>本報告為內部決策文件。｜賈維斯｜2026-07-21｜VETO 評估系列（同日）：veto-shopify-reassessment、veto-easystore-standalone、veto-service-proposal v5、veto-contract-review</p>
+</div>
+
+</div>
+</body>
+</html>
